@@ -1,4 +1,4 @@
-# News Sentiment Analysis Dashboard
+﻿# News Sentiment Analysis Dashboard
 
 An automated news sentiment analysis application that collects recent Indian news articles, analyzes their sentiment using VADER, stores the results in PostgreSQL, and presents insights through an interactive Streamlit dashboard.
 
@@ -127,7 +127,7 @@ The compound score determines the final sentiment label:
 |---|---|
 | Greater than or equal to 0.05 | Positive |
 | Less than or equal to -0.05 | Negative |
-| Between -0.05 and 0.05 | Neutral |
+| Greater than -0.05 and less than 0.05 | Neutral |
 
 Both the article title and description are combined before analysis.
 
@@ -221,12 +221,6 @@ source .venv/bin/activate
 
 ```bash
 pip install -r requirements.txt
-```
-
-The evaluation script also requires scikit-learn. Install it if you intend to run the evaluation:
-
-```bash
-pip install scikit-learn
 ```
 
 ### 4. Configure environment variables
