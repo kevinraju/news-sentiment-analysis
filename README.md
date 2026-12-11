@@ -92,35 +92,30 @@ flowchart TD
 
 ```text
 news-sentiment-analysis/
-│
-├── config/
-│   └── __init__.py
-│
-├── dashboard/
-│   ├── app.py
-│   ├── app_backup.py
-│   ├── app_before_final_fix.py
-│   └── fix_chart.py
-│
-├── src/
-│   ├── __init__.py
-│   ├── database.py
-│   ├── evaluate_sentiment.py
-│   ├── main.py
-│   ├── news_fetcher.py
-│   └── sentiment_analyzer.py
-│
-├── data/
-│   └── raw/
-│       ├── sentiment_news_*.json
-│       └── event_impact_labeled.csv
-│
-├── requirements.txt
-├── README.md
-└── .env
+|-- config/
+|   `-- __init__.py
+|-- dashboard/
+|   `-- app.py
+|-- docs/
+|   `-- images/
+|       |-- news-publisher-analysis.jpeg
+|       |-- news-sentiment-analysis-dashboard.jpeg
+|       |-- news-sentiment-article-explorer.jpeg
+|       |-- news-sentiment-bargraph.jpeg
+|       `-- news-sentiment-piechart.jpeg
+|-- src/
+|   |-- __init__.py
+|   |-- database.py
+|   |-- evaluate_sentiment.py
+|   |-- main.py
+|   |-- news_fetcher.py
+|   `-- sentiment_analyzer.py
+|-- .gitignore
+|-- README.md
+`-- requirements.txt
 ```
 
-Generated data files and `.env` are not intended to be committed to GitHub.
+Generated data, virtual environments, and `.env` credentials are excluded from version control.
 
 ## Sentiment Analysis Methodology
 
@@ -202,7 +197,7 @@ A file lock is used to prevent overlapping pipeline executions.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kevinraju/news-sentiment-analysis.git
 cd news-sentiment-analysis
 ```
 
